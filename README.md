@@ -64,5 +64,136 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-EveryoneSocial is a company surfaced via the API Evangelist harvest backlog (source: secondary-market) and added to the network as a stub for full-pipeline profiling.
-- https://www.nasdaqprivatemarket.com/
+EveryoneSocial provides an employee advocacy platform that enables companies to amplify their brand through employee sharing. The solution offers tools for advocacy, executive activation, company page insights, compliance, and integration with existing workflows. It serves enterprises across industries such as financial services, healthcare, manufacturing, and retail, helping them increase reach, engagement, and measurable ROI while simplifying content distribution and measurement.
+
+**Areas:** Company · Employee Advocacy · Marketing · SaaS · Enterprise
+
+## EveryoneSocial on APIs.io
+
+Everything profiled for EveryoneSocial is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/everyonesocial/](https://apis.io/providers/everyonesocial/)** — or go straight to one of the APIs or properties below.
+
+### APIs (5)
+
+- [EveryoneSocial Endpoints - Content API](https://apis.io/apis/everyonesocial/everyonesocial-endpoints-content-api/) — The Endpoints - Content API from EveryoneSocial, for endpoints - content.
+- [EveryoneSocial Endpoints - Disclosure API](https://apis.io/apis/everyonesocial/everyonesocial-endpoints-disclosure-api/) — The Endpoints - Disclosure API from EveryoneSocial, for endpoints - disclosure.
+- [EveryoneSocial Endpoints - Group API](https://apis.io/apis/everyonesocial/everyonesocial-endpoints-group-api/) — The Endpoints - Group API from EveryoneSocial, for endpoints - group.
+- [EveryoneSocial Endpoints - ShareStat API](https://apis.io/apis/everyonesocial/everyonesocial-endpoints-sharestat-api/) — The Endpoints - ShareStat API from EveryoneSocial, for endpoints - sharestat.
+- [EveryoneSocial Publish Content Process API](https://apis.io/apis/everyonesocial/everyonesocial-publish-content-process-api/) — The Publish Content Process API from EveryoneSocial, for publish content process.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [EveryoneSocial Agentic Access](https://apis.io/agentic-access/everyonesocial/everyonesocial-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [Content](https://apis.io/schemas/everyonesocial/everyonesocial-content/)
+- [ContentData](https://apis.io/schemas/everyonesocial/everyonesocial-content-data/)
+- [ContentPublishInfo](https://apis.io/schemas/everyonesocial/everyonesocial-content-publish-info/)
+- [Group](https://apis.io/schemas/everyonesocial/everyonesocial-group/)
+- [Metadata](https://apis.io/schemas/everyonesocial/everyonesocial-metadata/)
+- [PostURLResponse](https://apis.io/schemas/everyonesocial/everyonesocial-post-urlresponse/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Everyonesocial Context](https://apis.io/jsonld/everyonesocial/everyonesocial-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [EveryoneSocial API Rules](https://apis.io/rules/everyonesocial/everyonesocial-rules/)
+
+#### Security (4)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [EveryoneSocial Authentication](https://apis.io/security/everyonesocial/everyonesocial-authentication/)
+- [EveryoneSocial Domain Security](https://apis.io/security/everyonesocial/everyonesocial-domain-security/)
+- [EveryoneSocial Trust Center](https://apis.io/security/everyonesocial/everyonesocial-trust-center/)
+- [EveryoneSocial Vulnerability Disclosure](https://apis.io/security/everyonesocial/everyonesocial-vulnerability-disclosure/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://everyonesocial.com/)
+- [Documentation](https://developers.everyonesocial.com/)
+- [Getting started](https://help.everyonesocial.com/article/672-onboarding-checklist-overview)
+- [Pricing](https://everyonesocial.com/pricing/)
+- [Support](https://help.everyonesocial.com/)
+- [Blog](https://everyonesocial.com/blog/)
+- [Security](https://everyonesocial.com/security/)
+- [Compliance](https://trust.everyonesocial.com/)
+- [Terms of service](https://everyonesocial.com/terms-policies/)
+- [Privacy policy](https://everyonesocial.com/privacy-policy/)
+- [GitHub](https://github.com/EveryoneSocial)
+
+## API Evangelist rating
+
+**Kin Score 55.7** — strong · rubric 0.30.0 · scored 2026-12-01
+
+| Facet | Score |
+|---|---|
+| Discoverability | 73.2 |
+| Contract quality | 60.5 |
+| Contract governance | 79.1 |
+| Operational transparency | 28.6 |
+| Developer ergonomics | 46.9 |
+| Access clarity | 38.3 |
+
+**Agent readiness 35.2** — agent-ready
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | verified |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | unknown |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 35.3** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/everyonesocial/](https://apis.io/providers/everyonesocial/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for EveryoneSocial: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/everyonesocial/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
